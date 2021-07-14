@@ -1,0 +1,7 @@
+{
+  "color": {
+    "brand": { "primary": { "value": "#0969da" } },
+    "surface": { "default": { "value": "#ffffff" } },
+    "text": { "main": { "value": "#1a1a1a" } }
+  }
+}

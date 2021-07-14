@@ -1,0 +1,10 @@
+{
+  "name": "design-tokens",
+  "private": true,
+  "scripts": {
+    "build:tokens": "style-dictionary build"
+  },
+  "devDependencies": {
+    "style-dictionary": "3.0.1"
+  }
+}
