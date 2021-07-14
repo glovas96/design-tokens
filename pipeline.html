@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Design tokens</title>
+<link rel="stylesheet" href="build/variables.css"/>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;padding:1.25rem;background:var(--color-surface-default);color:var(--color-text-main)}
+.brand{padding:1rem;border:2px solid var(--color-brand-primary);border-radius:.35rem}
+</style>
+</head>
+<body>
+<h1 style="margin-top:0">design-tokens</h1>
+<p>JSON → Style Dictionary → CSS vars + ES modules.</p>
+<div class="brand">Фон кнопки: <code>--color-brand-primary</code></div>
+<pre style="font-size:.8rem;background:#f6f8fa;padding:.75rem">tokens/color.json → npm run build:tokens → build/*</pre>
+</body>
+</html>
